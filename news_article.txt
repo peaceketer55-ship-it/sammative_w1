@@ -1,0 +1,2 @@
+with article_path.open("r", encoding="utf-8") as file:
+    article_text = file.read()
